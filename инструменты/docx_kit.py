@@ -1,11 +1,13 @@
 # -*- coding: utf-8 -*-
 """Генератор законопроектов в формате образца ACT.260.
 
-Титул: ACT.N / IN THE SENATE OF THE STATE OF SAN ANDREAS / дата / ЗАКОНОПРОЕКТ / название.
-SECTION 1 — суть правки. SECTION 2 — таблица «настоящая редакция | предложенный вариант»,
-где красным (F4CCCC) помечен текст действующей редакции с ошибкой, зелёным (D9EAD3) — правка.
-Пояснение — простым человеческим языком.
+Требования владельца (08.12.2026):
+  1) НИКОГДА не использовать символ "—" (длинное тире). Только "-".
+  2) Цитировать статью ПОЛНОСТЬЮ: все части и пункты, без "…".
+  3) Каждая правка сопровождается СВОИМ пояснением прямо под ней
+     (таблица закрывается -> пояснение -> следующая таблица).
 """
+import re
 from docx import Document
 from docx.shared import Pt, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH
@@ -18,6 +20,17 @@ GREEN = 'D9EAD3'
 TXT = RGBColor(0x33, 0x33, 0x33)
 
 
+def dashes(s):
+    """Правило 1: только короткое тире. Длинное и среднее тире заменяются."""
+    if not isinstance(s, str):
+        return s
+    s = s.replace('\u2014', '-')   # em dash
+    s = s.replace('\u2013', '-')   # en dash
+    s = s.replace('\u2012', '-')
+    s = s.replace('\u2015', '-')
+    return s
+
+
 def _shade(run, fill):
     rPr = run._element.get_or_add_rPr()
     shd = OxmlElement('w:shd')
@@ -27,9 +40,10 @@ def _shade(run, fill):
     rPr.append(shd)
 
 
-def _run(par, text, *, bold=False, size=12, font='Times New Roman', color=TXT, shade=None):
-    r = par.add_run(text)
+def _run(par, text, *, bold=False, size=12, font='Times New Roman', color=TXT, shade=None, italic=False):
+    r = par.add_run(dashes(text))
     r.bold = bold
+    r.italic = italic
     r.font.size = Pt(size)
     r.font.name = font
     r.font.color.rgb = color
@@ -40,7 +54,6 @@ def _run(par, text, *, bold=False, size=12, font='Times New Roman', color=TXT, s
 
 
 def _segments(seg):
-    """Нормализует описание фрагмента в список пар (текст, цвет)."""
     if seg is None:
         return []
     if isinstance(seg, str):
@@ -63,9 +76,7 @@ def _fill_par(par, segs, size=10):
 
 
 def _blocks(cell_spec):
-    """Ячейка описывается списком абзацев; каждый абзац — строка/кортеж/вложенный список."""
     if isinstance(cell_spec, list):
-        # список может быть либо списком абзацев, либо одним абзацем из фрагментов
         if all(isinstance(x, (str, tuple)) for x in cell_spec):
             yield cell_spec
         else:
@@ -131,7 +142,34 @@ def _footer(doc, signer):
     _run(p, f'. Attest: {signer}', size=10)
 
 
-def build(path, act, title, date_en, date_ru, subject, essence, rows, explanation, signer='Marcus Nomad'):
+def _table(doc):
+    table = doc.add_table(rows=1, cols=2)
+    table.alignment = WD_TABLE_ALIGNMENT.CENTER
+    table.autofit = False
+    _borders(table)
+    for cell, text in zip(table.rows[0].cells, ('настоящая редакция', 'предложенный вариант')):
+        cell.width = Pt(297)
+        _run(cell.paragraphs[0], text, size=12)
+    return table
+
+
+def _row(table, left, right):
+    cells = table.add_row().cells
+    for cell, spec in ((cells[0], left), (cells[1], right)):
+        cell.width = Pt(297)
+        first = True
+        for block in _blocks(spec):
+            par = cell.paragraphs[0] if first else cell.add_paragraph()
+            first = False
+            par.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+            _fill_par(par, block)
+
+
+def build(path, act, title, date_en, date_ru, subject, essence, items, signer='Marcus Nomad', procedure=None):
+    """items: [{'left':..., 'right':..., 'note':'...'}, ...]
+
+    Каждый элемент - отдельная правка: своя таблица + своё пояснение под ней.
+    """
     doc = Document()
     sec = doc.sections[0]
     sec.left_margin = sec.right_margin = Pt(72)
@@ -167,6 +205,11 @@ def build(path, act, title, date_en, date_ru, subject, essence, rows, explanatio
     p.paragraph_format.first_line_indent = Pt(24)
     _run(p, essence, bold=True, size=12)
 
+    if procedure:
+        p = _para(doc, space_after=14)
+        p.paragraph_format.left_indent = Pt(12)
+        _run(p, procedure, size=11, bold=True)
+
     p = _para(doc, space_after=10)
     p.paragraph_format.first_line_indent = Pt(21)
     _run(p, f'SECTION 2. ВНЕСЕНИЕ ПРАВКИ В {title.upper()}', bold=True, size=12)
@@ -174,33 +217,21 @@ def build(path, act, title, date_en, date_ru, subject, essence, rows, explanatio
     p.paragraph_format.first_line_indent = Pt(24)
     _run(p, 'Внести в ' + title + ' следующие изменения:', size=12)
 
-    table = doc.add_table(rows=1, cols=2)
-    table.alignment = WD_TABLE_ALIGNMENT.CENTER
-    table.autofit = False
-    _borders(table)
-    for cell, text in zip(table.rows[0].cells, ('настоящая редакция', 'предложенный вариант')):
-        cell.width = Pt(297)
-        _run(cell.paragraphs[0], text, size=12)
+    for n, it in enumerate(items, 1):
+        # номер правки и её пояснение идут ПОД таблицей (правило 3)
+        if len(items) > 1:
+            p = _para(doc, space_after=4)
+            _run(p, f'Правка {n}.', bold=True, size=11)
 
-    for left, right in rows:
-        cells = table.add_row().cells
-        for cell, spec in ((cells[0], left), (cells[1], right)):
-            cell.width = Pt(297)
-            first = True
-            for block in _blocks(spec):
-                par = cell.paragraphs[0] if first else cell.add_paragraph()
-                first = False
-                par.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
-                _fill_par(par, block)
+        table = _table(doc)
+        _row(table, it['left'], it['right'])
 
-    _para(doc)
-
-    p = _para(doc, jc_both=True, space_after=6)
-    _run(p, 'Пояснение:', bold=True, size=12)
-    for item in explanation:
         p = _para(doc, jc_both=True, space_after=4)
-        p.paragraph_format.first_line_indent = Pt(24)
-        _run(p, item, size=12)
+        p.paragraph_format.first_line_indent = Pt(0)
+        p.paragraph_format.left_indent = Pt(12)
+        _run(p, 'Пояснение: ', bold=True, size=11)
+        _run(p, it['note'], size=11)
+        _para(doc, space_after=8)
 
     _para(doc)
     p = _para(doc, WD_ALIGN_PARAGRAPH.RIGHT)
