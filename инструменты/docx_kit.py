@@ -218,10 +218,17 @@ def build(path, act, title, date_en, date_ru, subject, essence, items, signer='M
     _run(p, 'Внести в ' + title + ' следующие изменения:', size=12)
 
     for n, it in enumerate(items, 1):
-        # номер правки и её пояснение идут ПОД таблицей (правило 3)
-        if len(items) > 1:
-            p = _para(doc, space_after=4)
-            _run(p, f'Правка {n}.', bold=True, size=11)
+        # Номер правки и её пояснение идут ПОД таблицей (правило 3).
+        # Владелец (08.12.2026): под «Правка N» писать, к какому документу
+        # правка относится и его название полностью - иначе не видно, к
+        # какому закону она. Поэтому подпись идёт всегда, даже когда правка
+        # одна: «Правка 1. Уголовный кодекс штата Сан-Андреас».
+        act_name = str(it.get('act') or title or '').strip()
+        label = f'Правка {n}.'
+        if act_name:
+            label = f'Правка {n}. {act_name}.'
+        p = _para(doc, space_after=4)
+        _run(p, label, bold=True, size=11)
 
         table = _table(doc)
         _row(table, it['left'], it['right'])
