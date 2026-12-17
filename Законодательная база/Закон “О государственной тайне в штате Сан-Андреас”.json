@@ -3,22 +3,12 @@
   "title": "Закон “О государственной тайне в штате Сан-Андреас”",
   "url": "https://forum.majestic-rp.ru/threads/zakon-o-gosudarstvennoi-taine-v-shtate-san-andreas.3727251",
   "norm_url": "https://forum.majestic-rp.ru/threads/zakon-o-gosudarstvennoi-taine-v-shtate-san-andreas.3727251",
-  "parsed_at": "2026-11-30 13:42:57",
-  "status": "changed",
-  "checksum": "5a1b1b154561e002fd018205f065900a34742f01baf7a57946ab1dddc70e7d41",
+  "parsed_at": "2026-12-13 16:59:25",
+  "status": "new",
+  "checksum": "56b88f9c5b89c53b772246da89417822bd8b2395f14922d8c81a2eca06c7484b",
   "layer": "server:Majestic РП | Memphis",
   "created_date": "11.11.2026",
-  "changes": [
-    "[Пост #1, автор: Tommy Harlow] изменения:",
-    "    БЫЛО:  ​ | Статья 1. | Сфера действия настоящего Закона.",
-    "    СТАЛО: Статья 1. Сфера действия настоящего Закона.",
-    "    БЫЛО:  Статья 2. | Основные понятия и термины.",
-    "    СТАЛО: Статья 2. Основные понятия и термины.",
-    "    БЫЛО:  ​ | Статья 3. | Основы взаимодействия.",
-    "    СТАЛО: Статья 3. Основы взаимодействия.",
-    "    БЫЛО:  Статья 4. | Порядок отнесения сведений к государственной тайне.",
-    "    СТАЛО: Статья 4. Порядок отнесения сведений к государственной тайне."
-  ],
+  "changes": null,
   "posts": [
     {
       "n": 1,
@@ -158,7 +148,9 @@
           "type": "paragraph",
           "text": "Примечание: Для получения информации или документации с уровнем секретности Confidential (C) и выше, лицо должно обладать доступом к уровню секретности Confidential (C) и выше соответственно (Регулируется Гл. 2, Ст. 3 настоящего Закона)"
         }
-      ]
+      ],
+      "post_id": "post-11782061",
+      "post_url": "https://forum.majestic-rp.ru/threads/zakon-o-gosudarstvennoi-taine-v-shtate-san-andreas.3727251/post-11782061"
     }
   ],
   "sections": [

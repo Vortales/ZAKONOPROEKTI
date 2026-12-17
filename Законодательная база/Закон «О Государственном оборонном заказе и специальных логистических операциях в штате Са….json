@@ -3,28 +3,12 @@
   "title": "Закон «О Государственном оборонном заказе и специальных логистических операциях в штате Сан-Андреас»",
   "url": "https://forum.majestic-rp.ru/threads/zakon-o-gosudarstvennom-oboronnom-zakaze-i-spetsial-nykh-logisticheskikh-operatsiyakh-v-shtate-san-andreas.3727258",
   "norm_url": "https://forum.majestic-rp.ru/threads/zakon-o-gosudarstvennom-oboronnom-zakaze-i-spetsial-nykh-logisticheskikh-operatsiyakh-v-shtate-san-andreas.3727258",
-  "parsed_at": "2026-11-30 13:42:35",
-  "status": "changed",
-  "checksum": "ec716e80689840a1fca9f14bd297e0dad61db20ec833ee993ff3366c6b31439e",
+  "parsed_at": "2026-12-13 16:58:38",
+  "status": "new",
+  "checksum": "c1e21c0b3d39abe4318a89fc207dcff4c8ab4cb26132770a134aaecb95bf9d1f",
   "layer": "server:Majestic РП | Memphis",
   "created_date": "11.11.2026",
-  "changes": [
-    "[Пост #1, автор: Tommy Harlow] изменения:",
-    "    БЫЛО:  Закон «О Государственном оборонном заказе и специальных логистических операциях в штате San-Andreas»​",
-    "    СТАЛО: Закон «О Государственном оборонном заказе и специальных логистических операциях в штате San-Andreas»",
-    "    БЫЛО:  ​ | Статья 1. | Государственный оборонный заказ (ГОЗ)",
-    "    СТАЛО: Статья 1. Государственный оборонный заказ (ГОЗ)",
-    "    БЫЛО:  Статья 2. | Статус Специальной логистической операции (СЛО)",
-    "    СТАЛО: Статья 2. Статус Специальной логистической операции (СЛО)",
-    "    БЫЛО:  ​ | Статья 3. | Неприкосновенность колонны и процесса производства",
-    "    СТАЛО: Статья 3. Неприкосновенность колонны и процесса производства",
-    "    БЫЛО:  Статья 4. | Исключительные случаи вмешательства",
-    "    СТАЛО: Статья 4. Исключительные случаи вмешательства",
-    "    БЫЛО:  ​ | Статья 5. | Санкции за препятствование",
-    "    СТАЛО: Статья 5. Санкции за препятствование",
-    "    БЫЛО:  ​ | Статья 6. | Особый регламент применения оружия",
-    "    СТАЛО: Статья 6. Особый регламент применения оружия"
-  ],
+  "changes": null,
   "posts": [
     {
       "n": 1,
@@ -159,6 +143,11 @@
           "type": "paragraph",
           "text": "ч. 3 В случае игнорирования двух законных требований о прекращении вышеуказанных действий, сотрудники сопровождения имеют право применить огнестрельное оружие для принудительной остановки транспортного средства (огонь по колесам)."
         }
+      ],
+      "post_id": "post-11782071",
+      "post_url": "https://forum.majestic-rp.ru/threads/zakon-o-gosudarstvennom-oboronnom-zakaze-i-spetsial-nykh-logisticheskikh-operatsiyakh-v-shtate-san-andreas.3727258/post-11782071",
+      "thread_links": [
+        "https://forum.majestic-rp.ru/threads/zakon-o-gosudarstvennom-oboronnom-zakaze-i-spetsial-nykh-logisticheskikh-operatsiyakh-v-shtate-san-andreas.3727258#-zakon-o-gosudarstvennom-oboronnom-zakaze-i-spetsial-nykh-logisticheskikh-operatsiyakh-v-shtate-san-andreas"
       ]
     }
   ],
