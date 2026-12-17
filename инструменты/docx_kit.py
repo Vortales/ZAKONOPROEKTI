@@ -169,6 +169,9 @@ def build(path, act, title, date_en, date_ru, subject, essence, items, signer='M
     """items: [{'left':..., 'right':..., 'note':'...'}, ...]
 
     Каждый элемент - отдельная правка: своя таблица + своё пояснение под ней.
+    Параметр procedure принят для совместимости, в документ не печатается:
+    порядок принятия - не текст законопроекта (требование владельца,
+    08.12.2026, формат §3 эталона ACT.260).
     """
     doc = Document()
     sec = doc.sections[0]
@@ -204,11 +207,6 @@ def build(path, act, title, date_en, date_ru, subject, essence, items, signer='M
     p = _para(doc, jc_both=True, space_after=14)
     p.paragraph_format.first_line_indent = Pt(24)
     _run(p, essence, bold=True, size=12)
-
-    if procedure:
-        p = _para(doc, space_after=14)
-        p.paragraph_format.left_indent = Pt(12)
-        _run(p, procedure, size=11, bold=True)
 
     p = _para(doc, space_after=10)
     p.paragraph_format.first_line_indent = Pt(21)
