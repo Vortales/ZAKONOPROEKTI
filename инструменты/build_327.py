@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import act327
 import act328
 import act329
-import act330
+# act330 отозван 08.12.2026 (работа над ошибками) - см. docstring act330.py
 import act331
 import act332
 import act333
@@ -45,7 +45,6 @@ ACTS = [
     (act327.build_327, 'ACT.327.Часть 6 статьи 80 Конституции.docx'),
     (act328.build_328, 'ACT.328.Право законодательной инициативы.docx'),
     (act329.build_329, 'ACT.329.Технические правки конституционных законов.docx'),
-    (act330.build_330, 'ACT.330.Предел наказания по совокупности.docx'),
     (act331.build_331, 'ACT.331.Битые ссылки и нумерация в кодексах.docx'),
     (act332.build_332, 'ACT.332.Структура Департамента национальной безопасности.docx'),
     (act333.build_333, 'ACT.333.Подчинение региональных правоохранительных органов.docx'),
