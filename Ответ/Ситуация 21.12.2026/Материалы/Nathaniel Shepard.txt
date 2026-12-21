@@ -1,0 +1,43 @@
+• Имя: Nathaniel Shepard
+• Организация: Federal Investigation Bureau
+• Автоштрафы: 5
+• Тел. номер: 56974632
+• Аресты: 3
+• Судимости: 0
+• Дом: Нет
+• Апарт: Нет
+
+Вкладка «История розыска»
+
+Орг.	Сотрудник	UID	Ранг	Розыск	Статья	Дата и время
+FIB	Slavik Ceo	55379	9	0 звезд (снят)	AS-234	14.12.2026 19:25
+FIB	Slavik Ceo	55379	9	5 звезд	AS-234	14.12.2026 19:25
+LSPD	Oliver Illusion	218425	3	0 звезд (снят)	16.15	08.12.2026 13:23
+CAM	Видеонаблюдение	—	—	3 звезды	Убийство	22.10.2026 20:34
+FIB	Hasan Killaura	123116	3	0 звезд (снят)	16.15 15.1.1 yk	04.10.2026 01:53
+FIB	Hasan Killaura	123116	3	5 звезд	16.15 15.1.1 yk	04.10.2026 01:53
+LSPD	Akimfo Rajabalov	14361	6	0 звезд (снят)	ошибка	02.10.2026 22:59
+LSPD	Akimfo Rajabalov	14361	6	5 звезд	15/1 1 ч2 ук	02.10.2026 17:17
+FIB	Harli Killa	7203	14	5 звезд	15.1.1ч2	24.09.2026 16:55
+FIB	Enrique Londo	13736	15	0 звезд (снят)	ошибка	23.09.2026 16:39
+FIB	Enrique Londo	13736	15	5 звезд	15.1ч2	22.09.2026 18:16
+
+Список проведенных арестов (Nathaniel Shepard)
+
+#	Орг.	Сотрудник	Преступник	Срок	Залог	Причина	Дата ареста
+310900	FIB	Nathaniel Shepard	Lily Cortezik	5	—	12.8ч2,12.7ч1 УК	21.12.2026 02:27
+310159	FIB	Nathaniel Shepard	Vladimir Cardinal	40	—	12.8ч2 УК	20.12.2026 20:11
+308551	FIB	Nathaniel Shepard	Rico Aave	70	—	17.2, 17.3 Ук	20.12.2026 00:26
+308482	FIB	Nathaniel Shepard	Sima Avangard	40	—	ст 12.8ч2 УК	20.12.2026 00:02
+308303	FIB	Nathaniel Shepard	Ame Allegri	5	—	12.8ч2 УК	19.12.2026 22:50
+308122	FIB	Nathaniel Shepard	Bob Cappuccino	30	75000	14.2 ак, 17.6 УК	19.12.2026 21:23
+308119	FIB	Nathaniel Shepard	Aleksey Skyburn	50	—	Ст. 13.4, 17.6 УК	19.12.2026 21:23
+305931	FIB	Nathaniel Shepard	Zhendos Lavandos	24	—	16.15,17.3 УК	18.12.2026 21:01
+304605	FIB	Nathaniel Shepard	Faren Corpses	5	—	12.8ч2 УК	18.12.2026 00:50
+304163	FIB	Nathaniel Shepard	Disa Psychotropic	40	—	17.2 УК	17.12.2026 21:22
+304130	FIB	Nathaniel Shepard	Icy Cortezkin	5	—	12.8ч2 Ук	17.12.2026 21:14
+304110	FIB	Nathaniel Shepard	Ember Gucci	5	—	12.8ч2	17.12.2026 21:08
+298275	FIB	Nathaniel Shepard	Lora Cortez	40	—	12.8ч2 УК	14.12.2026 20:24
+298085	FIB	Nathaniel Shepard	Knyaz Ingram	5	—	12.8.1 ук	14.12.2026 19:02
+293698	LSPD	Nathaniel Shepard	Rostik Skyborn	50	—	AS-546, 16.10ч2 УК SA	12.12.2026 20:34
+

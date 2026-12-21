@@ -1,0 +1,39 @@
+• Организация: Federal Investigation Bureau (FIB).
+• Статистика и контакты:
+	• Автоштрафы: 10
+	• Тел. номер: 77777737
+	• Аресты: 18
+	• Судимости: 0
+	• Дом / Апартаменты: Нет / Нет
+
+Таблица «История розыска»
+
+Орг.	Сотрудник	UID	Ранг	Розыск (звёзды)	Статья	Дата и время
+FIB	Slavik Ceo	55379	9	0 ★	AS-586 15.1ч2 п б	12.12.2026 22:55
+FIB	Slavik Ceo	55379	9	5 ★	AS-586	12.12.2026 22:54
+FIB	Aki Shepard	22159	9	0 ★	17.3 УК	10.12.2026 23:57
+FIB	Aki Shepard	22159	9	3 ★	17.3 УК	10.12.2026 23:56
+FIB	Bandy Londo	194885	4	0 ★	13.1 УК	10.12.2026 12:03
+FIB	Bandy Londo	194885	4	3 ★	13.1 УК	10.12.2026 12:03
+LSPD	Nathaniel Shepard	13735	3	0 ★	AS-0530	09.12.2026 22:10
+LSPD	Nathaniel Shepard	13735	3	5 ★	AS-0530	09.12.2026 22:10
+FIB	Slavik Ceo	55379	9	0 ★	AS-321	30.11.2026 17:30
+FIB	Slavik Ceo	55379	9	5 ★	AS-321	30.11.2026 17:30
+SHPD	Yantori Pravosudov	20716	11	0 ★	17.1 15.1.1 ч2 ук	28.11.2026 14:18
+
+#	Орг.	Сотрудник	Преступник	Срок	Залог	Причина	Дата ареста
+310629	FIB	Mint Londo	Timurka Wane	50	—	ук 15.1ч2 п б	20.12.2026 23:49
+310124	FIB	Mint Londo	Neo Invictus	5	—	12.8ч2ук	20.12.2026 19:42
+309819	FIB	Mint Londo	Netenyahu Brooks	70	—	17.1,12.8,17.3ук	20.12.2026 17:14
+309623	FIB	Mint Londo	El Thugger	70	—	12.8ч2,17.3ук	20.12.2026 15:18
+309607	FIB	Mint Londo	Nik Fortune	5	—	16.15ук	20.12.2026 15:12
+308067	FIB	Mint Londo	Otto Rexine	24	—	17.1ук	19.12.2026 20:59
+308065	FIB	Mint Londo	Rui Rexine	24	—	16.15,17.1ук	19.12.2026 20:59
+307958	FIB	Mint Londo	Bern Mythic	40	—	15.6ч1ук	19.12.2026 19:59
+307769	FIB	Mint Londo	Yung Trezini	5	75000	17 6 ук	19.12.2026 18:11
+305881	FIB	Mint Londo	Magomed Macallan	5	—	10.7ук	18.12.2026 20:38
+305648	FIB	Mint Londo	Yoshi Corpses	50	—	15.1.1 15.1 ч2 13.4ук	18.12.2026 18:56
+302662	FIB	Mint Londo	Jora Doe	50	—	as-539	16.12.2026 23:34
+301772	FIB	Mint Londo	Martin Nocapx	10	—	12.8,10.6ук	16.12.2026 16:30
+301757	FIB	Mint Londo	Avtosha Virt	5	—	17 2	16.12.2026 16:22
+301736	FIB	Mint Londo	Rai Blaze	10	—	12.8.1ч2ук	16.12.2026 16:05

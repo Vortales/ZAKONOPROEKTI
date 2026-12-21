@@ -1,0 +1,46 @@
+Верхняя панель
+
+• Saya Mythic
+
+Профиль игрока
+
+• Организация: Не состоит
+• Автоштрафы: 1
+• Тел. номер: 11111777
+• Аресты: 5
+• Судимости: 2
+• Дом: Нет
+• Апарт: Нет
+
+Таблица «История розыска»
+
+Орг.	Сотрудник	UID	Ранг	Розыск	Статья	Дата и время
+FIB	Giyu Killa	17781	16	0 из 5 звёзд	AS-575	21.12.2026 01:23
+FIB	Giyu Killa	17781	16	5 из 5 звёзд	AS-575	21.12.2026 01:22
+FIB	Giyu Killa	17781	16	5 из 5 звёзд	16.4	21.12.2026 01:10
+FIB	Hika Devochkin	3946	12	0 из 5 звёзд	as-101	20.12.2026 23:45
+FIB	Hika Devochkin	3946	12	5 из 5 звёзд	as-101	20.12.2026 23:45
+FIB	Enrique Londo	13736	15	0 из 5 звёзд	17.3 ук	05.12.2026 17:41
+FIB	Enrique Londo	13736	15	3 из 5 звёзд	17.3 ук	05.12.2026 17:41
+FIB	Enrique Londo	13736	15	0 из 5 звёзд	17.3 ук	05.12.2026 17:17
+FIB	Enrique Londo	13736	15	3 из 5 звёзд	17.3 ук	05.12.2026 17:17
+LSPD	Takizawa Paris	31900	14	0 из 5 звёзд	Обвинения сняты адвокатом	01.12.2026 16:38
+LSPD	Raze Noir	57545	3	0 из 5 звёзд	16.15 УК	21.11.2026 20:42
+
+#	Орг.	Сотрудник	Преступник	Срок	Залог	Причина	Дата ареста
+310759	LSPD	Saya Mythic	Giyu Killa	50		17.1 ук	21.12.2026 01:03
+310758	LSPD	Saya Mythic	Hika Killa	50		17.1 ук	21.12.2026 01:02
+310560	LSPD	Saya Mythic	Denchik Ultras	50		17.3 12.7 ч1 ук	20.12.2026 23:14
+310524	LSPD	Saya Mythic	Vanchezz Banhammer	5		16.15 ук	20.12.2026 22:56
+310222	LSPD	Saya Mythic	Terry Lennox	30		12.7ч1 ук	20.12.2026 20:46
+310141	LSPD	Saya Mythic	Vincent Bennor	30		12.7ч1 ук	20.12.2026 20:02
+310136	LSPD	Saya Mythic	Tailer Okin	5		16.15 ук	20.12.2026 19:54
+310113	LSPD	Saya Mythic	Bulat Midnight	5		16.15 ук	20.12.2026 19:35
+310053	LSPD	Saya Mythic	Alex Avery	40		12.7ч3 ук	20.12.2026 19:13
+310017	LSPD	Saya Mythic	Artyr Caputo	10		12.7ч1 17.3 ук	20.12.2026 18:53
+310013	LSPD	Saya Mythic	Suh Dih	30		17.3 16.15ук	20.12.2026 18:51
+309982	LSPD	Saya Mythic	Vlad Carter	50		15.7.ч1 17.3 ук	20.12.2026 18:38
+309923	LSPD	Saya Mythic	Daniel Simon	5		12.8ч1 ук	20.12.2026 18:04
+309803	LSPD	Saya Mythic	Earl Singleton	10		17.6 16.15 ук	20.12.2026 17:06
+309694	LSPD	Saya Mythic	Ivan Lamb	5		16.15ук	20.12.2026 15:56
+

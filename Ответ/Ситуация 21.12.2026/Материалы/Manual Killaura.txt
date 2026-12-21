@@ -1,0 +1,39 @@
+• Имя: Manual Killaura
+• Организация: Federal Investigation Bureau
+• Автоштрафы: 11
+• Тел. номер: 61990941
+• Аресты: 6
+• Судимости: 0
+• Дом: Нет
+• Апарт: Нет
+
+Орг.	Сотрудник	UID	Ранг	Розыск	Статья	Дата и время
+FIB	Akimfo Rajabalov	14361	12	0 звезд (снят)	17.6	20.12.2026 02:43
+FIB	Akimfo Rajabalov	14361	12	3 звезды	17/4	20.12.2026 02:43
+FIB	Akimfo Rajabalov	14361	12	0 звезд (снят)	123	20.12.2026 01:59
+FIB	Akimfo Rajabalov	14361	12	5 звезд	123	20.12.2026 01:59
+FIB	Hika Devochkin	3946	12	0 звезд (снят)	17.6	16.12.2026 20:22
+FIB	Hika Devochkin	3946	12	3 звезды	17.6	16.12.2026 20:22
+SHPD	Rawshan Devochkin	5137	2	0 звезд (снят)	as-0102	15.12.2026 20:19
+SHPD	Rawshan Devochkin	5137	2	5 звезд	as-0102	15.12.2026 20:18
+GOV	Stefano Lecter	170002	13	0 звезд (снят)	Постановление №1407	24.11.2026 19:11
+GOV	Stefano Lecter	170002	13	5 звезд	AS-184	24.11.2026 17:29
+FIB	Baby Babys	23724	9	0 звезд (снят)	ошибка	22.11.2026 17:11
+
+#	Орг.	Сотрудник	Преступник	Срок	Залог	Причина	Дата ареста
+310904	FIB	Manual Killaura	Kaized Mythic	30	60000	17.6	21.12.2026 02:30
+310450	FIB	Manual Killaura	Akira Reseller	70	—	17.2 17.3	20.12.2026 22:17
+310404	FIB	Manual Killaura	Akira Reseller	30	75000	17.3	20.12.2026 21:57
+310379	FIB	Manual Killaura	Teddyz Pitupi	30	75000	17.3 ук са	20.12.2026 21:46
+310349	FIB	Manual Killaura	Teddyz Pitupi	80	—	12.8.1 17.3 ук са	20.12.2026 21:36
+310308	FIB	Manual Killaura	Ammo Pitupi	80	—	12.8.1 17.3 16.15	20.12.2026 21:20
+309904	FIB	Manual Killaura	Trippie Xidovsky	5	—	12.8ч2	20.12.2026 17:57
+309903	FIB	Manual Killaura	Tom Foster	5	—	12.8ч2 16.15	20.12.2026 17:56
+309824	FIB	Manual Killaura	Lee Midnight	70	—	12.8ч2 13.2 17.3	20.12.2026 17:17
+309670	FIB	Manual Killaura	Tom Rockford	80	—	12.8.1 17.3ук са	20.12.2026 15:43
+309617	FIB	Manual Killaura	Vovka Corpsex	80	—	12.8.1 16.15 17.3ук са	20.12.2026 15:17
+308718	FIB	Manual Killaura	Michael Suspectx	40	—	15.6ч1 ук са	20.12.2026 01:42
+308626	FIB	Manual Killaura	Pedro Thugger	10	—	12.8ч2	20.12.2026 00:59
+308609	FIB	Manual Killaura	Sniff Keef	5	—	17.6 12.8.1	20.12.2026 00:52
+308083	FIB	Manual Killaura	Pavel Reacher	50	—	12.8.1	19.12.2026 21:08
+

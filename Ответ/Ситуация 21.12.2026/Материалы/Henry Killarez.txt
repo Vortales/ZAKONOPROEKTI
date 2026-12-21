@@ -1,0 +1,39 @@
+• Имя: Henry Killarez
+• Организация: Federal Investigation Bureau (FIB)
+• Автоштрафы: 28
+• Тел. номер: 55141672
+• Аресты: 66
+• Судимости: 0
+• Дом: Нет
+• Апарт.: Нет
+
+Таблица «История розыска»
+
+Орг.	Сотрудник	UID	Ранг	Розыск (звёзд)	Статья	Дата и время
+SHPD	Lost Found	41719	2	5	15.1ч2 ук орм	08.12.2026 10:39
+FIB	Wudy Castle	177386	9	0	12.7 ч2	06.12.2026 23:00
+FIB	Wudy Castle	177386	9	1	12.7 ч2	06.12.2026 23:00
+FIB	Wudy Castle	177386	9	0	17.2 17.3`	06.12.2026 22:57
+FIB	Wudy Castle	177386	9	5	17.2 17.3`	06.12.2026 22:57
+FIB	Trap Gucci	203383	3	0	17.1 ук	06.12.2026 22:15
+FIB	Trap Gucci	203383	3	5	17.1 ук	06.12.2026 22:15
+FIB	Serega Killa	7754	14	0	17.3	05.12.2026 01:52
+FIB	Serega Killa	7754	14	3	17.3	05.12.2026 01:51
+LSPD	Alexandr Killa	2660	10	0	17.1 ук	24.11.2026 22:47
+LSPD	Alexandr Killa	2660	10	5	17.1 ук	24.11.2026 22:46
+
+#	Орг.	Сотрудник	Преступник	Срок	Залог	Причина	Дата ареста
+310863	FIB	Henry Killarez	Erron Mythic	40	—	15.1ч1 ук	21.12.2026 01:56
+309712	FIB	Henry Killarez	Daniel Simon	40	—	12.8ч2 ук	20.12.2026 16:08
+286806	FIB	Henry Killarez	Shurik Cortez	50	—	12.8ч2 12.8.1 ук	08.12.2026 22:30
+286804	FIB	Henry Killarez	Minami Cortez	50	—	12.8ч2 12.8.1 16.15 ук	08.12.2026 22:29
+286793	FIB	Henry Killarez	Quint Cortez	50	—	12.1 ук	08.12.2026 22:22
+286791	FIB	Henry Killarez	Vetmo Cortez	50	—	12.8ч2 12.8.1 ук	08.12.2026 22:22
+286789	FIB	Henry Killarez	Lamar Cortez	50	—	12.1 ук	08.12.2026 22:21
+286780	FIB	Henry Killarez	Yerka Cortez	50	—	12.8ч2 12.8.1 ук	08.12.2026 22:17
+286765	FIB	Henry Killarez	Hag Cortez	50	—	17.1 ук	08.12.2026 22:06
+286084	FIB	Henry Killarez	Maro Corpses	70	—	15.6ч1 17.3 ук	08.12.2026 16:06
+286043	FIB	Henry Killarez	Lost Found	80	—	15.1.1ч2 12.8ч2 17.3 ук	08.12.2026 15:37
+278018	FIB	Henry Killarez	Vanya Cortezs	5	—	17.1 ук	04.12.2026 15:37
+271788	FIB	Henry Killarez	Maxxer Nomad	50	—	15.1ч2 12.8ч2 ук	30.11.2026 21:21
+270754	FIB	Henry Killarez	Zoorgi Damage	50	—	15.1ч2 17.6 16.12 ук	30.11.2026 11:29

@@ -1,0 +1,46 @@
+Верхняя панель
+
+• Takizawa Paris
+
+• Организация: Не состоит
+• Автоштрафы: 10
+• Тел. номер: 83207462
+• Аресты: 16
+• Судимости: 1
+• Дом: Нет
+• Апарт: Нет
+
+Таблица «История розыска»
+
+
+Орг.	Сотрудник	UID	Ранг	Розыск	Статья	Дата и время
+FIB	Giyu Killa	17781	16	0 из 5 звёзд	AS-576	21.12.2026 01:29
+FIB	Giyu Killa	17781	16	5 из 5 звёзд	AS-576	21.12.2026 01:29
+LSPD	Matthew Trouble	105176	9	0 из 5 звёзд	16.15	20.12.2026 00:05
+LSPD	Matthew Trouble	105176	9	1 из 5 звёзд	16.15	20.12.2026 00:05
+FIB	Aic Killa	3631	10	0 из 5 звёзд	-	19.12.2026 20:37
+FIB	Aic Killa	3631	10	5 из 5 звёзд	15.1 ч1 ОРМ	19.12.2026 19:58
+FIB	Tetsu Savage	218032	5	0 из 5 звёзд	17.1 12.8ч2 17.3	10.12.2026 18:49
+FIB	Dizvoid Tearz	208618	5	5 из 5 звёзд	17.1 12.8ч2 17.3	10.12.2026 18:46
+CAM	Видеонаблюдение	-	-	3 из 5 звёзд	Убийство	10.12.2026 14:01
+LSPD	Petya Parkir	23503	4	0 из 5 звёзд	17.3	04.12.2026 14:14
+LSPD	Petya Parkir	23503	4	5 из 5 звёзд	17.3	04.12.2026 14:14
+
+
+#	Орг.	Сотрудник	Преступник	Срок	Залог	Причина	Дата ареста
+310634	LSPD	Takizawa Paris	Hika Devochkin	50		15.1.1 ч1	20.12.2026 23:50
+308628	LSPD	Takizawa Paris	Killua Akiyama	5		16.15	20.12.2026 01:00
+308617	LSPD	Takizawa Paris	Yuki Sun	30		17.3	20.12.2026 00:56
+307289	LSPD	Takizawa Paris	Way Love	50	15000	15.1 15.6 17.3 19.3 ук	19.12.2026 13:45
+304885	LSPD	Takizawa Paris	Sonya Aerogril	5	15000	16.15	18.12.2026 09:12
+287539	LSPD	Takizawa Paris	Moral Gucci	5	15000	16.15	09.12.2026 12:56
+284016	LSPD	Takizawa Paris	Kropal Scav	5	15000	16.15	07.12.2026 14:41
+283800	LSPD	Takizawa Paris	Zara Magamedova	5		17.1	07.12.2026 12:24
+283778	LSPD	Takizawa Paris	Zara Magamedova	5	15000	16.15	07.12.2026 12:02
+283775	LSPD	Takizawa Paris	Florist Size	5		16.15	07.12.2026 11:58
+283772	LSPD	Takizawa Paris	Florist Size	5		16.15	07.12.2026 11:55
+283770	LSPD	Takizawa Paris	Florist Size	5	15000	16.15	07.12.2026 11:52
+283763	LSPD	Takizawa Paris	Florist Size	5	15000	16.15	07.12.2026 11:45
+281805	LSPD	Takizawa Paris	Aori Pakost	5		16.15	06.12.2026 13:49
+276614	LSPD	Takizawa Paris	Danya Grimez	5	15000	16.15	03.12.2026 16:45
+
