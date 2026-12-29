@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Чтение новой законодательной базы (НЗБ) из папки «Законодательная база/».
 
-Формат основного документа `clean_Законодательная база.docx`:
+Формат основного документа `clean_Законодательная база.docx` (промт из файла удалён):
   - акты идут подряд, каждый обёрнут строками `{` и `}`;
   - заголовок акта стоит перед строкой со ссылкой на форум (`https://...`);
   - разметка: `=== ГЛАВА N ===`, `=== СТАТЬЯ N ===`, `=== ч. N ===`, `=== ПРИМЕЧАНИЕ ===`.
@@ -23,10 +23,9 @@ MARK = re.compile(r'^===\s*(ГЛАВА|СТАТЬЯ|ч\.|ПРИМЕЧАНИЕ)\s
 
 
 def main_lines(path=None):
+    """Все абзацы документа. Служебного промта в файле нет (удалён по указанию владельца)."""
     path = path or os.path.join(BASE_DIR, MAIN)
-    paras = [p.text for p in Document(path).paragraphs]
-    start = next(i for i, p in enumerate(paras) if p.startswith('Далее правила проекта и нормативная база'))
-    return paras[start + 1:]
+    return [p.text for p in Document(path).paragraphs]
 
 
 def load_acts(path=None):
